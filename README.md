@@ -8,7 +8,7 @@
 
 A native Windows desktop utility for hardware monitoring, safer system maintenance, cloud-backed storage and network management.
 
-**Created and maintained by [Amar](https://github.com/dj4550797-lab) · A Flixora Dev project**
+**Created and maintained by [Tejasvi Gupta](https://github.com/dj4550797-lab) · A Flixora Dev project**
 
 <p>
   <a href="https://github.com/dj4550797-lab/Cloud-Boost/releases"><img src="https://img.shields.io/github/v/release/dj4550797-lab/Cloud-Boost?include_prereleases&style=for-the-badge&color=2DA6B2&logo=github" alt="Public release version" /></a>
@@ -320,12 +320,12 @@ Roadmap items are targets, not delivery promises.
 
 <table>
   <tr>
-    <td width="96" align="center"><a href="https://github.com/dj4550797-lab"><img src="https://github.com/dj4550797-lab.png?size=160" width="88" alt="Amar's GitHub profile" /></a></td>
-    <td><strong>Amar</strong><br />Creator, independent developer and maintainer<br /><a href="https://github.com/dj4550797-lab">GitHub profile</a> · Flixora Dev</td>
+    <td width="96" align="center"><a href="https://github.com/dj4550797-lab"><img src="https://github.com/dj4550797-lab.png?size=160" width="88" alt="Tejasvi Gupta's GitHub profile" /></a></td>
+    <td><strong>Tejasvi Gupta</strong><br />Creator, independent developer and maintainer<br /><a href="https://github.com/dj4550797-lab">GitHub profile</a> · Flixora Dev</td>
   </tr>
 </table>
 
-CloudBoost is an independent Flixora Dev project led by Amar. Product direction, feature requirements and release decisions are maintained by the developer. Development uses AI-assisted workflows, including Google Antigravity for coding assistance, Google Stitch for UI design references, and ChatGPT for planning, review and documentation assistance. These tools are not project owners or endorsers.
+CloudBoost is an independent Flixora Dev project led by Tejasvi Gupta. Product direction, feature requirements and release decisions are maintained by the developer. Development uses AI-assisted workflows, including Google Antigravity for coding assistance, Google Stitch for UI design references, and ChatGPT for planning, review and documentation assistance. These tools are not project owners or endorsers.
 
 Thank you to the maintainers of .NET/WPF, CommunityToolkit.Mvvm, Go, SQLite, Rclone, WinFsp, Wintun, and other third-party components used in the application. See the release-specific notices for exact attribution and licensing.
 
@@ -333,7 +333,7 @@ Thank you to the maintainers of .NET/WPF, CommunityToolkit.Mvvm, Go, SQLite, Rcl
 
 <div align="center">
 
-**Made by Amar · Flixora Dev**
+**Made by Tejasvi Gupta · Flixora Dev**
 
 Optimize. Connect. Perform.
 
